@@ -1,0 +1,6 @@
+# Downloaded signal data (~88 MB, re-create with src/download_data.py)
+data/
+
+# Python caches
+__pycache__/
+*.pyc

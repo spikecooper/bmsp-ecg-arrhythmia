@@ -1,0 +1,8 @@
+# BMSP ECG project - Python >= 3.10
+# versions tested: Python 3.13.14, see README "Requirements"
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+PyWavelets>=1.5
+wfdb>=7.0
+matplotlib>=3.9

@@ -1,0 +1,54 @@
+[load] 43 records (DS1=22, DS2=21)
+  100 [DS2] lead=MLII beats=2273 Se=1.0000 PPV=1.0000 FPs=0
+  101 [DS1] lead=MLII beats=1865 Se=0.9995 PPV=0.9979 FPs=4
+  103 [DS2] lead=MLII beats=2084 Se=0.9986 PPV=1.0000 FPs=0
+  105 [DS2] lead=MLII beats=2572 Se=0.9965 PPV=0.9786 FPs=56
+  106 [DS1] lead=MLII beats=2027 Se=0.9946 PPV=0.9995 FPs=1
+  108 [DS1] lead=MLII beats=1763 Se=0.9955 PPV=0.8544 FPs=299
+  109 [DS1] lead=MLII beats=2532 Se=0.9980 PPV=1.0000 FPs=0
+  111 [DS2] lead=MLII beats=2124 Se=0.9944 PPV=0.9934 FPs=14
+  112 [DS1] lead=MLII beats=2539 Se=1.0000 PPV=1.0000 FPs=0
+  113 [DS2] lead=MLII beats=1795 Se=1.0000 PPV=1.0000 FPs=0
+  114 [DS1] lead=MLII beats=1879 Se=0.9989 PPV=1.0000 FPs=0
+  115 [DS1] lead=MLII beats=1953 Se=1.0000 PPV=1.0000 FPs=0
+  116 [DS1] lead=MLII beats=2412 Se=0.9896 PPV=0.9983 FPs=4
+  117 [DS2] lead=MLII beats=1535 Se=1.0000 PPV=1.0000 FPs=0
+  118 [DS1] lead=MLII beats=2278 Se=1.0000 PPV=1.0000 FPs=0
+  119 [DS1] lead=MLII beats=1987 Se=1.0000 PPV=0.9995 FPs=1
+  121 [DS2] lead=MLII beats=1863 Se=0.9989 PPV=1.0000 FPs=0
+  122 [DS1] lead=MLII beats=2476 Se=1.0000 PPV=1.0000 FPs=0
+  123 [DS2] lead=MLII beats=1518 Se=0.9980 PPV=1.0000 FPs=0
+  124 [DS1] lead=MLII beats=1619 Se=0.9901 PPV=1.0000 FPs=0
+  200 [DS2] lead=MLII beats=2601 Se=0.9981 PPV=0.9992 FPs=2
+  201 [DS1] lead=MLII beats=1963 Se=0.9664 PPV=1.0000 FPs=0
+  202 [DS2] lead=MLII beats=2136 Se=0.9916 PPV=1.0000 FPs=0
+  203 [DS1] lead=MLII beats=2980 Se=0.9584 PPV=0.9962 FPs=11
+  205 [DS1] lead=MLII beats=2656 Se=0.9989 PPV=1.0000 FPs=0
+  207 [DS1] lead=MLII beats=1860 Se=0.9909 PPV=0.8265 FPs=387
+  208 [DS1] lead=MLII beats=2955 Se=0.9827 PPV=0.9979 FPs=6
+  209 [DS1] lead=MLII beats=3005 Se=1.0000 PPV=0.9990 FPs=3
+  210 [DS2] lead=MLII beats=2650 Se=0.9823 PPV=0.9985 FPs=4
+  212 [DS2] lead=MLII beats=2748 Se=1.0000 PPV=1.0000 FPs=0
+  214 [DS2] lead=MLII beats=2262 Se=0.9973 PPV=1.0000 FPs=0
+  215 [DS1] lead=MLII beats=3363 Se=0.9988 PPV=1.0000 FPs=0
+  219 [DS2] lead=MLII beats=2154 Se=0.9968 PPV=1.0000 FPs=0
+  220 [DS1] lead=MLII beats=2048 Se=1.0000 PPV=1.0000 FPs=0
+  221 [DS2] lead=MLII beats=2427 Se=0.9955 PPV=1.0000 FPs=0
+  222 [DS2] lead=MLII beats=2483 Se=0.9863 PPV=0.9863 FPs=34
+  223 [DS1] lead=MLII beats=2605 Se=0.9950 PPV=1.0000 FPs=0
+  228 [DS2] lead=MLII beats=2053 Se=0.9347 PPV=0.9964 FPs=7
+  230 [DS1] lead=MLII beats=2256 Se=1.0000 PPV=1.0000 FPs=0
+  231 [DS2] lead=MLII beats=1571 Se=1.0000 PPV=1.0000 FPs=0
+  232 [DS2] lead=MLII beats=1780 Se=0.9994 PPV=0.9994 FPs=1
+  233 [DS2] lead=MLII beats=3079 Se=0.9977 PPV=1.0000 FPs=0
+  234 [DS2] lead=MLII beats=2753 Se=0.9989 PPV=1.0000 FPs=0
+[detection] pooled Se=0.9934 PPV=0.9915 TP=96834 FP=834 FN=648
+[pca] explained variance of 12 components: 0.975
+[counts] {'N': {'DS1': 45851, 'DS2': 41602, 'total': 87453}, 'S': {'DS1': 944, 'DS2': 1809, 'total': 2753}, 'V': {'DS1': 3788, 'DS2': 3000, 'total': 6788}, 'F': {'DS1': 414, 'DS2': 26, 'total': 440}}
+[svm_none        ] acc=0.8680 kappa=0.4606 macroF1=0.5051 macroNSV=0.6728 f1/class=['0.926', '0.173', '0.919', '0.002'] (14.0 s)
+[svm_weights     ] acc=0.8073 kappa=0.3603 macroF1=0.5038 macroNSV=0.6713 f1/class=['0.887', '0.202', '0.925', '0.001'] (18.3 s)
+[svm_resampling  ] acc=0.7547 kappa=0.3089 macroF1=0.4727 macroNSV=0.6299 f1/class=['0.852', '0.202', '0.835', '0.001'] (14.5 s)
+[rf_none         ] acc=0.9483 kappa=0.6899 macroF1=0.5147 macroNSV=0.6862 f1/class=['0.972', '0.143', '0.944', '0.000'] (13.8 s)
+[rf_weights      ] acc=0.9248 kappa=0.5947 macroF1=0.5012 macroNSV=0.6672 f1/class=['0.959', '0.097', '0.945', '0.003'] (7.6 s)
+[rf_resampling   ] acc=0.9035 kappa=0.5519 macroF1=0.5114 macroNSV=0.6810 f1/class=['0.946', '0.161', '0.936', '0.003'] (4.4 s)
+[done] total 91.1 s -> results
